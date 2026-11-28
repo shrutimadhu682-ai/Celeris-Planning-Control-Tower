@@ -1,0 +1,65 @@
+[
+ {
+  "file": "train.csv",
+  "rows": 248248,
+  "columns": 15,
+  "null_cells": 6945,
+  "duplicate_rows": 2946,
+  "label_variants": 499,
+  "non_numeric_in_numeric_columns": 218
+ },
+ {
+  "file": "test.csv",
+  "rows": 58219,
+  "columns": 10,
+  "null_cells": 0,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ },
+ {
+  "file": "macro_indicators.csv",
+  "rows": 114,
+  "columns": 11,
+  "null_cells": 5,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ },
+ {
+  "file": "sku_master.csv",
+  "rows": 601,
+  "columns": 10,
+  "null_cells": 1184,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ },
+ {
+  "file": "events_calendar.csv",
+  "rows": 68,
+  "columns": 7,
+  "null_cells": 1,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ },
+ {
+  "file": "inventory_stockouts.csv",
+  "rows": 5830,
+  "columns": 11,
+  "null_cells": 0,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ },
+ {
+  "file": "sample_submission.csv",
+  "rows": 5,
+  "columns": 4,
+  "null_cells": 0,
+  "duplicate_rows": 0,
+  "label_variants": 0,
+  "non_numeric_in_numeric_columns": 0
+ }
+]

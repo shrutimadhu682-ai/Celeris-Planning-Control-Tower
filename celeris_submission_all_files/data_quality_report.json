@@ -1,0 +1,122 @@
+[
+ {
+  "issue": "Date format / typo (7 formats, impossible years)",
+  "file": "train.csv",
+  "rows_affected": 276,
+  "action": "Parsed all formats; Date is authoritative"
+ },
+ {
+  "issue": "Duplicate Record_ID",
+  "file": "train.csv",
+  "rows_affected": 3682,
+  "action": "Kept latest Load_Timestamp"
+ },
+ {
+  "issue": "Exact duplicate rows",
+  "file": "train.csv",
+  "rows_affected": 2,
+  "action": "Dropped"
+ },
+ {
+  "issue": "Inconsistent labels (customer, region, channel)",
+  "file": "train.csv",
+  "rows_affected": 208,
+  "action": "Mapped to canonical names"
+ },
+ {
+  "issue": "Malformed SKU_ID",
+  "file": "train.csv",
+  "rows_affected": 3741,
+  "action": "Normalised to FAM-NNN"
+ },
+ {
+  "issue": "Units with thousand separators / non-numeric",
+  "file": "train.csv",
+  "rows_affected": 44,
+  "action": "Parsed"
+ },
+ {
+  "issue": "Negative units",
+  "file": "train.csv",
+  "rows_affected": 491,
+  "action": "Nulled then rebuilt from revenue / price"
+ },
+ {
+  "issue": "Price unit / currency errors",
+  "file": "train.csv",
+  "rows_affected": 37551,
+  "action": "Replaced by SKU-year price (rule 4)"
+ },
+ {
+  "issue": "Units scale errors (x10/x100/x1000)",
+  "file": "train.csv",
+  "rows_affected": 1178,
+  "action": "Rebuilt from revenue / price"
+ },
+ {
+  "issue": "Revenue not equal to units x price",
+  "file": "train.csv",
+  "rows_affected": 1154,
+  "action": "Revenue recomputed"
+ },
+ {
+  "issue": "Missing region",
+  "file": "train.csv",
+  "rows_affected": 942,
+  "action": "Imputed from SKU-customer-channel"
+ },
+ {
+  "issue": "Sales outside launch / EOL window",
+  "file": "train.csv + sku_master.csv",
+  "rows_affected": 16,
+  "action": "Dropped (rule 5)"
+ },
+ {
+  "issue": "Stray rows after last complete month",
+  "file": "train.csv",
+  "rows_affected": 0,
+  "action": "Dropped"
+ },
+ {
+  "issue": "Duplicate months",
+  "file": "macro_indicators.csv",
+  "rows_affected": 1,
+  "action": "Averaged"
+ },
+ {
+  "issue": "Missing indicator values",
+  "file": "macro_indicators.csv",
+  "rows_affected": 5,
+  "action": "Forward / back filled"
+ },
+ {
+  "issue": "Stock identity violated (Req+Carried-Shipped-Back-Lost)",
+  "file": "inventory_stockouts.csv",
+  "rows_affected": 0,
+  "action": "Used Requested as demand"
+ },
+ {
+  "issue": "Duplicate rows",
+  "file": "inventory_stockouts.csv",
+  "rows_affected": 0,
+  "action": "Checked"
+ },
+ {
+  "issue": "EOL before launch / unknown Replaces_SKU",
+  "file": "sku_master.csv",
+  "rows_affected": 0,
+  "action": "Flagged"
+ },
+ {
+  "issue": "Demand anomalies (unit errors, one-offs)",
+  "file": "train.csv",
+  "rows_affected": 8074,
+  "action": "See anomaly register"
+ },
+ {
+  "issue": "Stockout months uncensored",
+  "file": "inventory_stockouts.csv",
+  "rows_affected": 4954,
+  "action": "Requested units used as true demand"
+ }
+]
