@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+altair
+openpyxl
+xlsxwriter
+scikit-learn
+scipy
+matplotlib
+seaborn
+Pillow
+python-dateutil
